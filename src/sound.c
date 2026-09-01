@@ -1,7 +1,7 @@
 /* sound.c — QBERT NEO sound effects */
 #include "sound.h"
 
-static SOUNDEFFECT game_sounds[10] = {
+static const SOUNDEFFECT game_sounds[10] = {
     /* 1 hop A: quick rising blip */
     { 1, 3, 0, 0x0140, 0x0020, 1, 0, 0x00C0, 0x01C0, 13, 3, 1, 0, 0, 15 },
     /* 2 lit:   bright chirp */
@@ -26,7 +26,5 @@ static SOUNDEFFECT game_sounds[10] = {
 
 void sound_init(void) {
     InstallSoundDriver();
-    WaitVsync();
-    WaitVsync();
     InstallSounds(game_sounds, 10);
 }

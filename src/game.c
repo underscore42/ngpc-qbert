@@ -267,7 +267,7 @@ void start_level(void) {
 
 void game_start(void) {
     score = 0;
-    lives = 3;
+    lives = 30;
     level = 1;
     start_level();
 }
